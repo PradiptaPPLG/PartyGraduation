@@ -1,20 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lutfi's Graduation Party 2025</title>
-    <meta name="description" content="Join us in celebrating Lutfi's graduation on July 12, 2025. A night of joy, music, and memories.">
+    <meta name="description"
+        content="Join us in celebrating Lutfi's graduation on July 12, 2025. A night of joy, music, and memories.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         :root {
-            --primary: #D4AF37; /* Gold */
+            --primary: #D4AF37;
+            /* Gold */
             --primary-light: #F1E5AC;
-            --bg-dark: #1A0F00; /* Dark Chocolate Brown */
-            --bg-soft: #261600; /* Soft Chocolate Brown */
+            --bg-dark: #1A0F00;
+            /* Dark Chocolate Brown */
+            --bg-soft: #261600;
+            /* Soft Chocolate Brown */
             --text-light: #F5F5F5;
             --text-muted: #A0A0A0;
             --glass: rgba(255, 255, 255, 0.05);
@@ -36,7 +43,9 @@
             overflow-x: hidden;
         }
 
-        h1, h2, h3 {
+        h1,
+        h2,
+        h3 {
             font-family: 'Playfair Display', serif;
         }
 
@@ -89,12 +98,19 @@
         }
 
         @keyframes fadeInOut {
-            from { opacity: 0.3; }
-            to { opacity: 1; }
+            from {
+                opacity: 0.3;
+            }
+
+            to {
+                opacity: 1;
+            }
         }
 
         @keyframes loading {
-            to { left: 100%; }
+            to {
+                left: 100%;
+            }
         }
 
         /* Hero Section */
@@ -124,7 +140,9 @@
         }
 
         @keyframes zoomOut {
-            to { transform: scale(1); }
+            to {
+                transform: scale(1);
+            }
         }
 
         .hero-overlay {
@@ -167,7 +185,8 @@
         .hero-name {
             font-size: clamp(2.5rem, 8vw, 5rem);
             color: var(--primary);
-            margin-bottom: 80px; /* Increased spacing */
+            margin-bottom: 80px;
+            /* Increased spacing */
             letter-spacing: 5px;
         }
 
@@ -217,8 +236,15 @@
         }
 
         @keyframes scrollMouse {
-            0% { top: 5px; opacity: 1; }
-            100% { top: 20px; opacity: 0; }
+            0% {
+                top: 5px;
+                opacity: 1;
+            }
+
+            100% {
+                top: 20px;
+                opacity: 0;
+            }
         }
 
         /* Sections */
@@ -235,7 +261,7 @@
             padding-right: 0;
         }
 
-        .bg-dark-soft > div {
+        .bg-dark-soft>div {
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 20px;
@@ -415,7 +441,8 @@
             color: var(--text-muted);
         }
 
-        .form-group input, .form-group select {
+        .form-group input,
+        .form-group select {
             width: 100%;
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--glass-border);
@@ -523,7 +550,7 @@
             left: 0;
             width: 100%;
             padding: 20px;
-            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
             color: white;
             font-size: 0.9rem;
             opacity: 0;
@@ -576,30 +603,68 @@
             transform: translateY(30px);
             transition: opacity 0.8s ease, transform 0.8s ease;
         }
+
         [data-aos].aos-animate {
             opacity: 1;
             transform: translateY(0);
         }
-        [data-aos-delay="100"] { transition-delay: 0.1s; }
-        [data-aos-delay="200"] { transition-delay: 0.2s; }
-        [data-aos-delay="300"] { transition-delay: 0.3s; }
-        [data-aos-delay="400"] { transition-delay: 0.4s; }
-        [data-aos-delay="500"] { transition-delay: 0.5s; }
-        
-        [data-aos="zoom-in"] { transform: scale(0.9); }
-        [data-aos="zoom-in"].aos-animate { transform: scale(1); }
-        
-        [data-aos="flip-left"] { transform: perspective(2500px) rotateY(-100deg); }
-        [data-aos="flip-left"].aos-animate { transform: perspective(2500px) rotateY(0); }
+
+        [data-aos-delay="100"] {
+            transition-delay: 0.1s;
+        }
+
+        [data-aos-delay="200"] {
+            transition-delay: 0.2s;
+        }
+
+        [data-aos-delay="300"] {
+            transition-delay: 0.3s;
+        }
+
+        [data-aos-delay="400"] {
+            transition-delay: 0.4s;
+        }
+
+        [data-aos-delay="500"] {
+            transition-delay: 0.5s;
+        }
+
+        [data-aos="zoom-in"] {
+            transform: scale(0.9);
+        }
+
+        [data-aos="zoom-in"].aos-animate {
+            transform: scale(1);
+        }
+
+        [data-aos="flip-left"] {
+            transform: perspective(2500px) rotateY(-100deg);
+        }
+
+        [data-aos="flip-left"].aos-animate {
+            transform: perspective(2500px) rotateY(0);
+        }
 
         @media (max-width: 768px) {
-            .section-container { padding: 60px 20px; }
-            .countdown { gap: 10px; }
-            .time-sep { font-size: 1.5rem; }
-            .rsvp-card { padding: 40px 20px; }
+            .section-container {
+                padding: 60px 20px;
+            }
+
+            .countdown {
+                gap: 10px;
+            }
+
+            .time-sep {
+                font-size: 1.5rem;
+            }
+
+            .rsvp-card {
+                padding: 40px 20px;
+            }
         }
     </style>
 </head>
+
 <body>
     <div id="loader" class="loader-overlay">
         <div class="loader-content">
@@ -634,10 +699,13 @@
             </div>
             <div class="section-body text-center">
                 <p class="opening-text" data-aos="fade-up">
-                    With gratitude to God Almighty, <strong>LUTFI</strong> has officially completed his education and is now ready to step into a new chapter of life.
+                    With gratitude to God Almighty, <strong>LUTFI</strong> has officially completed his education and is
+                    now ready to step into a new chapter of life.
                 </p>
                 <p class="opening-text" data-aos="fade-up" data-aos-delay="200">
-                    This achievement is not mine alone — it is the result of the prayers, support, and love from all of you. Therefore, I invite the people who mean the most to me to join together in celebrating this special moment in an atmosphere of warmth and happiness.
+                    This achievement is not mine alone — it is the result of the prayers, support, and love from all of
+                    you. Therefore, I invite the people who mean the most to me to join together in celebrating this
+                    special moment in an atmosphere of warmth and happiness.
                 </p>
             </div>
         </section>
@@ -665,8 +733,8 @@
                     <div class="event-card" data-aos="flip-left" data-aos-delay="200">
                         <div class="event-icon"><i data-lucide="map-pin"></i></div>
                         <h3>Location</h3>
-                        <p class="event-main">Kedai Kolega</p>
-                        <p class="event-sub">Jl. Merdeka No. 45, Jakarta</p>
+                        <p class="event-main">Gor SMKN1 Ciamis
+                        <p class="event-sub">Jl. Jend. Sudirman Lingk. Cibeureum No.269, 
                     </div>
                     <div class="event-card" data-aos="flip-left" data-aos-delay="300">
                         <div class="event-icon"><i data-lucide="shirt"></i></div>
@@ -746,7 +814,7 @@
                         <div class="info-content">
                             <h3>Location</h3>
                             <p>Kedai Kolega, Jl. Merdeka No. 45, Jakarta</p>
-                            <a href="https://maps.google.com" target="_blank" class="link-btn">Open Google Maps →</a>
+                            <a href="https://www.google.com/maps/search/Kedai+Kolega+Jakarta" target="_blank" class="link-btn">Open Google Maps →</a>
                         </div>
                     </div>
                     <div class="info-item" data-aos="fade-up" data-aos-delay="300">
@@ -779,15 +847,18 @@
             <div class="section-header">
                 <span class="section-num">05 — Memories</span>
                 <h2 class="section-title">Journey Gallery</h2>
-                <p class="section-subtitle">A glimpse of the moments we've shared — from the beginning to this graduation.</p>
+                <p class="section-subtitle">A glimpse of the moments we've shared — from the beginning to this
+                    graduation.</p>
             </div>
             <div class="gallery-grid">
                 <div class="gallery-item" data-category="Graduation">
-                    <img src="https://images.unsplash.com/photo-1544717297-fa95b3697628?q=80&w=1000" alt="Graduation Cap">
+                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1000"
+                        alt="Graduation Cap">
                     <div class="gallery-label">Graduation Cap</div>
                 </div>
                 <div class="gallery-item" data-category="Celebration">
-                    <img src="https://images.unsplash.com/photo-1530103043960-ef38714abb15?q=80&w=800" alt="Celebration">
+                    <img src="https://images.unsplash.com/photo-1530103043960-ef38714abb15?q=80&w=800"
+                        alt="Celebration">
                     <div class="gallery-label">Celebration</div>
                 </div>
                 <div class="gallery-item" data-category="Friends">
@@ -891,4 +962,5 @@
         });
     </script>
 </body>
+
 </html>
